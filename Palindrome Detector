@@ -1,0 +1,25 @@
+#Creating a program to check if a numer is a palindrome or not?
+e = int(input("Enter any number:  "))
+x = str(e)
+y = len(x)
+if y%2 == 0:
+    z = 0
+    for i in range(0,y):
+        if x[i]==x[y-1-i]:
+            z += 1
+    if z == y:
+        print(e, "is a Palindrome")
+    else:
+        print(e, "is not a palindrome")
+else:
+    z= 0
+    for i in range(0,y):
+        if i != (y+1)/2:
+            if x[i] == x[y-1-i]:
+                z += 1
+    if z == (y-1):
+        print(e, "is a Palindrome")
+    else:
+        print(e, "is not a palindrome")
+            
+        
